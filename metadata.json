@@ -1,0 +1,6 @@
+{
+  "name": "iGPSPORT",
+  "description": "A high-performance sports and GPS cycling application engineered with Geometric Balance. Features modular light card layouts, real-time interactive route recording, live metrics telemetry, and coach analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
